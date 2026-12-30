@@ -1,0 +1,28 @@
+# what build.py makes
+/build/
+/quick/packed.bin
+/quick/quick.prg
+/loader/lz1.bin
+/loader/lz2.bin
+/loader/lzc.bin
+/loader/game.lz
+/loader/ldblock.bin
+/loader/loader.prg
+/game/hamcom.prg
+
+# Kick Assembler's by-products
+*.sym
+*.vs
+*.dbg
+ByteDump.txt
+
+# what the generators write beside themselves
+/generators/*.bin
+/generators/*.inc
+/generators/*.png
+/generators/tune.json
+/generators/lzcache.pickle
+
+# Python
+__pycache__/
+*.pyc

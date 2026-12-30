@@ -1,0 +1,10 @@
+# source and text: let Git look after line endings
+* text=auto
+
+# data: never touch
+*.bin binary
+*.prg binary
+*.d64 binary
+*.lz  binary
+*.wav binary
+*.png binary
